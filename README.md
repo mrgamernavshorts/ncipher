@@ -3,6 +3,8 @@ A custom cipher algorithm i made which also ciphers to special characters!
 
 ## Build instructions
 
+You can alternatively use `yay -S ncipher-git` or any aur helper you want.
+
 Make Sure you have `make` and `clang` installed. Or you can compile it with any compiler you want :)
 
 1. Clone this repo.
